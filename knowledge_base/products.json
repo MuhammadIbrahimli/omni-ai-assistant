@@ -1,0 +1,80 @@
+[
+  {
+    "name": "Oud Royale",
+    "brand_inspired_by": "Tom Ford Oud Wood",
+    "description": "Богатый восточный аттар с глубокими древесными нотами уда и тёплым амбровым шлейфом. Идеален для вечера и особых случаев.",
+    "notes": {
+      "top": ["кардамон", "шафран"],
+      "middle": ["уд", "сандал"],
+      "base": ["ваниль", "амбра", "тонка"]
+    },
+    "volume_ml": 12,
+    "price": 45,
+    "in_stock": true
+  },
+  {
+    "name": "Desert Rose Attar",
+    "brand_inspired_by": "Byredo Gypsy Water",
+    "description": "Лёгкий цветочно-древесный аттар с нотами розы и кедра. Универсальный аромат на каждый день.",
+    "notes": {
+      "top": ["бергамот", "перец"],
+      "middle": ["роза", "фиалка"],
+      "base": ["кедр", "ваниль", "ладан"]
+    },
+    "volume_ml": 12,
+    "price": 38,
+    "in_stock": true
+  },
+  {
+    "name": "Musk Al Tahara",
+    "brand_inspired_by": "Narciso Rodriguez For Her",
+    "description": "Чистый белый мускус с мягким цветочным акцентом. Нежный и стойкий, подходит для повседневного использования.",
+    "notes": {
+      "top": ["цитрус"],
+      "middle": ["белый мускус", "жасмин"],
+      "base": ["амбра", "сандал"]
+    },
+    "volume_ml": 6,
+    "price": 25,
+    "in_stock": true
+  },
+  {
+    "name": "Amber Nights",
+    "brand_inspired_by": "Maison Francis Kurkdjian Baccarat Rouge 540",
+    "description": "Сладкий амбровый аттар с нотами шафрана и кедра. Яркий, запоминающийся аромат с сильным шлейфом.",
+    "notes": {
+      "top": ["шафран", "миндаль"],
+      "middle": ["жасмин", "кедр"],
+      "base": ["амбра", "мох", "ваниль"]
+    },
+    "volume_ml": 12,
+    "price": 52,
+    "in_stock": true
+  },
+  {
+    "name": "Sultan's Blend",
+    "brand_inspired_by": "Amouage Interlude Man",
+    "description": "Сложная пряно-древесная композиция с ладаном и удом. Для ценителей насыщенных восточных ароматов.",
+    "notes": {
+      "top": ["орегано", "перец"],
+      "middle": ["ладан", "опопонакс"],
+      "base": ["уд", "кожа", "амбра"]
+    },
+    "volume_ml": 12,
+    "price": 58,
+    "in_stock": false
+  },
+  {
+    "name": "Jasmine Sambac Oil",
+    "brand_inspired_by": "Serge Lutens À la Nuit",
+    "description": "Чистый жасминовый аттар без лишних добавок. Интенсивный цветочный аромат, раскрывается постепенно.",
+    "notes": {
+      "top": ["зелёные ноты"],
+      "middle": ["жасмин самбак", "тубероза"],
+      "base": ["мускус", "сандал"]
+    },
+    "volume_ml": 6,
+    "price": 32,
+    "in_stock": true
+  }
+]
